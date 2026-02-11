@@ -1,0 +1,12 @@
+Web Project : Music Player
+Team :Shahvez memon -023-23-0086  , Abdul Sami -023-23-0087
+
+This project is a simple music player created using HTML, CSS, and JavaScript. It allows the user to select audio files from their laptop and play them directly in the browser. 
+Multiple songs can be added at once but only audio with extension like mp4 e.t.c, and they are displayed in a playlist.
+
+The music player includes basic controls such as play, pause, stop, next, and previous. A volume slider is provided to control sound level,
+ and a seek bar allows the user to move forward or backward in the song. The current time and total duration of the song are also shown.
+
+The project also includes repeat and shuffle features to improve user experience. An audio visualizer is added which shows animated bars while the song is playing, making the player more interactive.
+
+NOTE :- In visualizer part some help was taken from AI 
