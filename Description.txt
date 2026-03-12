@@ -10,3 +10,4 @@ The music player includes basic controls such as play, pause, stop, next, and pr
 The project also includes repeat and shuffle features to improve user experience. An audio visualizer is added which shows animated bars while the song is playing, making the player more interactive.
 
 NOTE :- In visualizer part some help was taken from AI 
+hello
